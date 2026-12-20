@@ -1,4 +1,8 @@
-# Нейросоюз
+# НЕЙРОСОЮЗ
+
+**[Установить навыки](https://github.com/neurosouz-org/plugins#readme)** · [BB](https://github.com/neurosouz-org/plugins#bb) · [Claude Code](https://github.com/neurosouz-org/plugins#claude-code) · [Codex](https://github.com/neurosouz-org/plugins#codex)
+
+[Открыть библиотеку](https://github.com/neurosouz-org/library) · [Выбрать задачу](https://github.com/neurosouz-org/library/blob/main/map/start.md)
 
 Мы делаем ИИ-агентов и проверяем, что им уже можно поручить. У каждого свои проекты. В общую библиотеку приносим задачи, удачные решения и разборы того, что сломалось.
 
@@ -6,7 +10,7 @@
 
 ## С чего начать
 
-- [Найти свою задачу на карте](https://github.com/neurosouz-org/library/blob/main/map/start.md)
+- [Подготовить или проверить материал с агентом](https://github.com/neurosouz-org/plugins#первый-запуск)
 - [Повторить первый опыт в браузере](https://github.com/neurosouz-org/library/blob/main/map/trial.md)
 - [Посмотреть, как мы проверяем вклады](https://github.com/neurosouz-org/library/blob/main/CONTRIBUTING.md)
 
