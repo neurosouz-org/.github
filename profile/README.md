@@ -11,7 +11,7 @@
 https://raw.githubusercontent.com/neurosouz-org/plugins/main/install.json
 Проверь текущую установку. Разрешён только плагин neurosouz из neurosouz-org/plugins.
 Перед изменениями покажи команды и дождись моего согласия.
-Проверь оба навыка, покажи карту задач и предложи первый опыт. Ничего не публикуй.
+Проверь все навыки из JSON, покажи карту задач и предложи первый опыт. Ничего не публикуй.
 ```
 
 [Установить вручную](https://github.com/neurosouz-org/plugins#установка) · [Попробовать без установки](https://github.com/neurosouz-org/library/blob/main/map/trial.md)
