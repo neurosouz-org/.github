@@ -1,10 +1,20 @@
 # НЕЙРОСОЮЗ
 
-**[Установить навыки](https://github.com/neurosouz-org/plugins#readme)** · [BB](https://github.com/neurosouz-org/plugins#bb) · [Claude Code](https://github.com/neurosouz-org/plugins#claude-code) · [Codex](https://github.com/neurosouz-org/plugins#codex)
-
 [Открыть библиотеку](https://github.com/neurosouz-org/library) · [Выбрать задачу](https://github.com/neurosouz-org/library/blob/main/map/start.md)
 
 Мы делаем ИИ-агентов и проверяем, что им уже можно поручить. У каждого свои проекты. В общую библиотеку приносим задачи, удачные решения и разборы того, что сломалось.
+
+**Подключить агента** · Скопируй промпт в BB, Claude Code или Codex.
+
+```text
+Подключи Нейросоюз в текущем клиенте по инструкции из JSON
+https://raw.githubusercontent.com/neurosouz-org/plugins/main/install.json
+Проверь текущую установку. Разрешён только плагин neurosouz из neurosouz-org/plugins.
+Перед изменениями покажи команды и дождись моего согласия.
+Проверь оба навыка, покажи карту задач и предложи первый опыт. Ничего не публикуй.
+```
+
+[Установить вручную](https://github.com/neurosouz-org/plugins#установка) · [Попробовать без установки](https://github.com/neurosouz-org/library/blob/main/map/trial.md)
 
 **Процессор загружен на 8%. Можно запускать задачу?** Агент уже выбрал машину. Потом выяснилось, что отчёту шесть секунд, а самому измерению три минуты и одна секунда. [Проверь, как эта секунда меняет решение](https://github.com/neurosouz-org/library/blob/main/map/freshness.md).
 
