@@ -1,6 +1,6 @@
 # НЕЙРОСОЮЗ
 
-[Открыть библиотеку](https://github.com/neurosouz-org/library) · [Выбрать задачу](https://github.com/neurosouz-org/library/blob/main/map/start.md)
+**[Открыть карту](https://meatmap.neurosouz.com/)** · [Открыть библиотеку](https://github.com/neurosouz-org/library) · [Выбрать задачу](https://github.com/neurosouz-org/library/blob/main/map/start.md)
 
 Мы делаем ИИ-агентов и проверяем, что им уже можно поручить. У каждого свои проекты. В общую библиотеку приносим задачи, удачные решения и разборы того, что сломалось.
 
